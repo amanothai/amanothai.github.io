@@ -11,6 +11,8 @@ Explore our open roles below and take the next step in your engineering journey 
 
 ## Open position
 
+### Permanent positions
+
 <!-- - None -->
 
 <!-- [Junior Software Engineer](./careers/software-engineer-junior-level.md) -->
@@ -20,3 +22,11 @@ Explore our open roles below and take the next step in your engineering journey 
 - [Middle Software Engineer (C# Backend Focus)](./careers/software-engineer-middle-level-backend.md)
 
 - [QA Software Tester](./careers/qa-tester-middle-level.md)
+
+### Outsource contract positions
+
+Outsource contract of 6 months to 1 year, with a possible path to a permanent position based on performance. Benefits for outsource staff come from the outsourcing partner company; each position page links to the permanent staff benefits for reference.
+
+- [Software Engineer, Middle to Senior (.NET and TypeScript) - Outsource Contract](./careers/outsource/software-engineer-dotnet-typescript.md)
+
+- [QA Software Tester (Manual or Automation) - Outsource Contract](./careers/outsource/qa-tester.md)
