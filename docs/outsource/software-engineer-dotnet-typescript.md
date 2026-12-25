@@ -67,7 +67,7 @@ You will work closely with our engineers, QA, and product owners on a real produ
 
 This is an outsource contract position, so your **employment terms and benefits (salary, bonus, leave, insurance, and others) come from your employer, the outsourcing partner company**, and follow that company's policies. They are **not the same as the benefits of Amano Thai permanent staff**. Please confirm the details directly with the partner company during the hiring process.
 
-If you move to a **permanent position** with Amano Thai, the permanent staff benefits apply. You can check them in the [Benefits section of the permanent Middle Software Engineer (C# Backend Focus) position](../software-engineer-middle-level-backend.md#benefits).
+If you move to a **permanent position** with Amano Thai, the permanent staff benefits apply. You can check them in the [Benefits section of the permanent Middle Software Engineer (C# Backend Focus) position](../careers/software-engineer-middle-level-backend.md#benefits).
 
 What you can expect while working with us:
 

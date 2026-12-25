@@ -27,6 +27,6 @@ Explore our open roles below and take the next step in your engineering journey 
 
 Outsource contract of 6 months to 1 year, with a possible path to a permanent position based on performance. Benefits for outsource staff come from the outsourcing partner company; each position page links to the permanent staff benefits for reference.
 
-- [Software Engineer, Middle to Senior (.NET and TypeScript) - Outsource Contract](./careers/outsource/software-engineer-dotnet-typescript.md)
+- [Software Engineer, Middle to Senior (.NET and TypeScript) - Outsource Contract](./outsource/software-engineer-dotnet-typescript.md)
 
-- [QA Software Tester (Manual or Automation) - Outsource Contract](./careers/outsource/qa-tester.md)
+- [QA Software Tester (Manual or Automation) - Outsource Contract](./outsource/qa-tester.md)

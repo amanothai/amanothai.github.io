@@ -68,7 +68,7 @@ For **automation** roles, we also look for hands-on experience with at least one
 
 This is an outsource contract position, so your **employment terms and benefits (salary, bonus, leave, insurance, and others) come from your employer, the outsourcing partner company**, and follow that company's policies. They are **not the same as the benefits of Amano Thai permanent staff**. Please confirm the details directly with the partner company during the hiring process.
 
-If you move to a **permanent position** with Amano Thai, the permanent staff benefits apply. You can check them in the [Benefits section of the permanent QA Software Tester position](../qa-tester-middle-level.md#benefits).
+If you move to a **permanent position** with Amano Thai, the permanent staff benefits apply. You can check them in the [Benefits section of the permanent QA Software Tester position](../careers/qa-tester-middle-level.md#benefits).
 
 What you can expect while working with us:
 
