@@ -53,7 +53,7 @@ You will work closely with software engineers, product owners, and designers to 
 - **Annual Salary Increases** — Performance-based salary reviews conducted **every year** to ensure your compensation reflects your growth.
 - **Commutative Paid Leave** — Enjoy **7+ days of annual leave per year**, with unused days **accumulating year over year** for better flexibility and work-life balance.
 - **Company Trip** — Annual **company-sponsored trips** as a reward and team-building opportunity which may be overseas depending on the year and budget.
-- **Flexible Work Day** — We trust you to manage your time, with options for hybrid and remote work.
+- **Flexible Work Day** — We trust you to manage your time, with options for hybrid and remote work. Work-from-home and hybrid arrangements may change based on performance, company rules, or working requirements, and can be changed at any time. New staff may be required to come to the office on working days during the early period for training.
 - **Learning & Development Budget** — Yearly allowance for courses, certifications, books, or conferences of your choice.
 - **Health & Wellness Support** — Comprehensive medical insurance, and mental wellness support.
 - **Top-tier Equipment** — Get the latest MacBook or equivalent hardware and access to premium development tools.
